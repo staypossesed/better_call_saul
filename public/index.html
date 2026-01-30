@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Better Call Saul - Attorney Services</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Animated Background -->
+    <div class="bg-animation"></div>
+    
+    <!-- Header -->
+    <header class="main-header">
+        <div class="header-content">
+            <h1 class="logo">BETTER CALL SAUL!</h1>
+            <p class="tagline">Attorney at Law - No Case Too Small, No Fee Too Big!</p>
+            <div class="phone-number">
+                <span class="blink">📞 (505) 503-4455</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="main-nav">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#consultations" class="nav-link">Consultations</a>
+        <a href="#testimonials" class="nav-link">Testimonials</a>
+        <a href="#as-seen-on-tv" class="nav-link">As Seen on TV</a>
+        <a href="#contact" class="nav-link">Contact</a>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero-section">
+            <div class="container">
+                <div class="hero-content">
+                    <h2 class="retro-title">SAUL CAN HELP YOU!</h2>
+                    <div class="flashing-text">
+                        <span>⚖️ CRIMINAL DEFENSE ⚖️</span>
+                        <span>💼 BUSINESS LAW 💼</span>
+                        <span>🚗 PERSONAL INJURY 🚗</span>
+                    </div>
+                    <p class="hero-text">
+                        When you need the best legal representation in Albuquerque, 
+                        you Better Call Saul! With years of experience and a track record 
+                        of success, Saul Goodman is your go-to attorney for all legal matters.
+                    </p>
+                    <button class="cta-button" onclick="scrollToSection('contact')">
+                        FREE CONSULTATION NOW!
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Consultations Section -->
+        <section id="consultations" class="section">
+            <div class="container">
+                <h2 class="section-title">CONSULTATIONS</h2>
+                <div class="consultations-grid" id="consultations-grid">
+                    <!-- Consultations will be loaded via JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section id="testimonials" class="section alt-bg">
+            <div class="container">
+                <h2 class="section-title">TESTIMONIALS</h2>
+                <div class="testimonials-grid" id="testimonials-grid">
+                    <!-- Testimonials will be loaded via JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <!-- As Seen on TV Section -->
+        <section id="as-seen-on-tv" class="section">
+            <div class="container">
+                <h2 class="section-title">AS SEEN ON TV</h2>
+                <div class="tv-section">
+                    <div class="tv-frame">
+                        <div class="tv-screen">
+                            <div class="static-effect"></div>
+                            <div class="tv-content">
+                                <h3>BETTER CALL SAUL!</h3>
+                                <p>Watch Saul's commercials and see why he's the most trusted attorney in New Mexico!</p>
+                                <div class="video-placeholder">
+                                    <div class="play-button">▶</div>
+                                    <p>Click to watch consultation video</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="tv-info">
+                        <h3>Featured on AMC</h3>
+                        <p>Saul Goodman has been featured in numerous television commercials and appearances. His unique approach to law and memorable catchphrase "Better Call Saul!" has made him a household name.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section alt-bg">
+            <div class="container">
+                <h2 class="section-title">CONTACT SAUL</h2>
+                <div class="contact-wrapper">
+                    <div class="contact-info">
+                        <h3>Get in Touch</h3>
+                        <div class="contact-item">
+                            <strong>Phone:</strong> (505) 503-4455
+                        </div>
+                        <div class="contact-item">
+                            <strong>Email:</strong> saul@bettercallsaul.com
+                        </div>
+                        <div class="contact-item">
+                            <strong>Address:</strong> 9800 Montgomery Blvd NE, Albuquerque, NM
+                        </div>
+                        <div class="contact-item">
+                            <strong>Hours:</strong> 24/7 Emergency Service Available
+                        </div>
+                    </div>
+                    <form class="contact-form" id="contact-form">
+                        <h3>Send a Message</h3>
+                        <div class="form-group">
+                            <label for="name">Name:</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email:</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone:</label>
+                            <input type="tel" id="phone" name="phone" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message:</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="submit-button">SEND MESSAGE</button>
+                        <div id="form-message" class="form-message"></div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container">
+            <p>&copy; 2024 Better Call Saul Attorney Services. All rights reserved.</p>
+            <p class="footer-disclaimer">This is a fan website. Better Call Saul is a trademark of AMC Network Entertainment LLC.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
